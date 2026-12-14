@@ -54,19 +54,6 @@ export default function Hero({ onApply }) {
               Cek permohonan saya
             </a>
           </div>
-
-          <a
-            href="#layanan"
-            className="btn mr-3 border-gold bg-gold text-[#2b1d0e]"
-          >
-            Pilih layanan
-          </a>
-          <a
-            href="#lacak"
-            className="btn border-white/60 bg-transparent text-white"
-          >
-            Cek permohonan saya
-          </a>
         </div>
         <div data-tour="korsel" className="min-w-0 text-center">
           <div
