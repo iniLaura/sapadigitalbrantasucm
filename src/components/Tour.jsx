@@ -19,6 +19,7 @@ export default function Tour({ onClose }) {
       el.scrollIntoView({ block: 'center', behavior: 'instant' })
       setBox(el.getBoundingClientRect())
     }
+<<<<<<< HEAD
     document.body.classList.add('tur-jalan')
     document.body.classList.toggle('tur-chat', key === 'chat')
     measure()
@@ -27,6 +28,11 @@ export default function Tour({ onClose }) {
       removeEventListener('resize', measure)
       document.body.classList.remove('tur-jalan', 'tur-chat')
     }
+=======
+    measure()
+    addEventListener('resize', measure)
+    return () => removeEventListener('resize', measure)
+>>>>>>> 68f1d9445dfbdf715c4d331c0eab7fa8f6380b4a
   }, [key])
   const low = box && box.top + box.height / 2 > innerHeight / 2
   return (

@@ -24,10 +24,15 @@ export default function Hero({ onApply }) {
         <div>
           <h1 className="mb-4 text-4xl md:text-5xl">{greeting()}. Arsip apa yang bisa kami bantu carikan?</h1>
           <p className="mb-6 max-w-lg text-lg text-[#fbefd6]">Cukup tiga langkah: pilih layanan, isi formulir, lalu simpan nomor resi Anda.</p>
+<<<<<<< HEAD
           <div className="flex flex-wrap gap-3">
           <a href="#layanan" className="btn border-gold bg-gold text-[#2b1d0e]">Pilih layanan</a>
           <a href="#lacak" className="btn border-white/60 bg-transparent text-white">Cek permohonan saya</a>
           </div>
+=======
+          <a href="#layanan" className="btn mr-3 border-gold bg-gold text-[#2b1d0e]">Pilih layanan</a>
+          <a href="#lacak" className="btn border-white/60 bg-transparent text-white">Cek permohonan saya</a>
+>>>>>>> 68f1d9445dfbdf715c4d331c0eab7fa8f6380b4a
         </div>
         <div data-tour="korsel" className="min-w-0 text-center">
           <div className="h-76 touch-pan-y [perspective:1000px]" onPointerDown={(e) => { setAuto(false); dragged.current = false; start.current = e.clientX }} onPointerUp={release} onPointerLeave={release}>

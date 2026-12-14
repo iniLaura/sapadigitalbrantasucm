@@ -41,7 +41,11 @@ export default function App() {
       <footer className="mx-auto max-w-6xl border-t border-line px-5 pt-8 pb-24 text-soft">SAPA Digital. Data dan dokumen di situs ini hanya contoh.</footer>
       {service !== null && <ApplyModal initial={service} onSubmit={submit} onTrack={(id) => { setService(null); track(id) }} onClose={() => setService(null)} />}
       {phase === 'invite' && (
+<<<<<<< HEAD
         <div className="card drop fixed inset-x-0 top-3 z-30 mx-auto w-[min(23rem,calc(100vw-2rem))] shadow-2xl">
+=======
+        <div className="card pop fixed bottom-4 left-4 z-20 w-[min(23rem,calc(100vw-2rem))] shadow-2xl">
+>>>>>>> 68f1d9445dfbdf715c4d331c0eab7fa8f6380b4a
           <b>Baru pertama ke sini?</b>
           <p className="my-2">Saya antar keliling, hanya 6 perhentian.</p>
           <button className="btn mr-2" onClick={() => setPhase('tour')}>Ayo keliling</button>

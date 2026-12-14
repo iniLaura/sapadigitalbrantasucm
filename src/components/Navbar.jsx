@@ -25,8 +25,13 @@ export default function Navbar({ onHelp }) {
   const item = 'rounded-lg px-3 py-2 text-left font-bold hover:bg-sand/25'
   return (
     <header className="sticky top-0 z-10 border-b border-line bg-bg/85 backdrop-blur-lg">
+<<<<<<< HEAD
       <nav aria-label="Navigasi utama" className="relative flex flex-wrap items-center gap-2 px-4 py-3 sm:gap-3 sm:px-6 lg:pr-[clamp(6rem,8vw,10rem)] lg:pl-[clamp(3rem,8vw,10rem)]">
         <b className="mr-auto flex items-center gap-2 font-serif text-xl sm:gap-3 sm:text-2xl font-normal">
+=======
+      <nav aria-label="Navigasi utama" className="relative flex flex-wrap items-center gap-3 px-6 py-3 lg:pr-[clamp(6rem,8vw,10rem)] lg:pl-[clamp(3rem,8vw,10rem)]">
+        <b className="mr-auto flex items-center gap-3 font-serif text-2xl font-normal">
+>>>>>>> 68f1d9445dfbdf715c4d331c0eab7fa8f6380b4a
           <i aria-hidden="true" className="size-7 rounded-md bg-linear-135 from-gold to-clay" />SAPA Digital
         </b>
         <button className="rounded-lg border border-line px-3 py-1.5 lg:hidden" aria-expanded={open} onClick={() => setOpen(!open)}>Menu</button>
